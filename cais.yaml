@@ -1,0 +1,12 @@
+version: 1
+recipe: laravel
+php: "8.4"
+build:
+  - composer install --no-dev --optimize-autoloader
+  - pnpm install --frozen-lockfile
+  - pnpm run build
+staging:
+  domains:
+    - staging.example.com
+  exposure: tailnet
+  health: /up
