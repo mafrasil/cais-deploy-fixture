@@ -1,0 +1,18 @@
+version: 1
+recipe: laravel
+php: "8.4"
+build:
+  - composer install --no-dev --optimize-autoloader
+  - pnpm install --frozen-lockfile
+  - pnpm run build
+staging:
+  domains:
+    - cais-deploy-fixture-staging.localhost
+  exposure: tailnet
+  health: /up
+  migrate: artisan
+  services:
+    - postgres
+    - redis
+  worker: horizon
+  schedule: artisan
