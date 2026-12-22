@@ -19,6 +19,6 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        abort_if(request()->is('up'), 500);
+        //
     }
 }

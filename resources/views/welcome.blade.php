@@ -4,7 +4,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title>First deploy with a database</title>
+        <title>Notes added</title>
 
         @fonts
 
