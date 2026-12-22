@@ -8,6 +8,7 @@ return new class extends Migration
 {
     public function up(): void
     {
+        Schema::dropIfExists('notes');
         Schema::create('notes', function (Blueprint $table) {
             $table->id();
             $table->string('body');
