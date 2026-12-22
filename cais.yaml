@@ -7,7 +7,7 @@ build:
   - pnpm run build
 staging:
   domains:
-    - cais-deploy-fixture-staging.localhost
+    - realapp-staging.localhost
   exposure: tailnet
   health: /up
   migrate: artisan
