@@ -12,6 +12,6 @@ return new class extends Migration
             $table->id();
             $table->string('body');
         });
-        Schema::table('note', fn (Blueprint $table) => $table->string('title'));
+        Schema::table('notes', fn (Blueprint $table) => $table->string('title')->default(''));
     }
 };
