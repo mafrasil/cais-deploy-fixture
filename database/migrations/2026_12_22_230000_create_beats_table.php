@@ -15,7 +15,7 @@ return new class extends Migration
             $table->jsonb('meta');
             $table->timestampTz('at');
         });
-        DB::statement('create index beats_meta on beats using gin (meta)');
+        if (DB::getDriverName() === 'pgsql') DB::statement('create index beats_meta on beats using gin (meta)');
     }
 
     public function down(): void

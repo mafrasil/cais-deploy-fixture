@@ -7,12 +7,11 @@ build:
   - pnpm run build
 staging:
   domains:
-    - realapp-restore.localhost
+    - realapp-lite.localhost
   exposure: tailnet
   health: /up
   migrate: artisan
   services:
-    - postgres
     - redis
   worker: horizon
   schedule: artisan
