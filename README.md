@@ -4,3 +4,4 @@ A fresh Laravel 13 app with a `cais.yaml`, used to test Cais deploys end to end 
 
 `cais.yaml` asks for a staging deploy on the server's tailnet only, with no migration step.
 
+Wed Dec 23 03:50:37 WET 2026
