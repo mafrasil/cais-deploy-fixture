@@ -7,7 +7,7 @@ build:
   - pnpm run build
 staging:
   domains:
-    - realapp-copies.localhost
+    - realapp-restore.localhost
   exposure: tailnet
   health: /up
   migrate: artisan
